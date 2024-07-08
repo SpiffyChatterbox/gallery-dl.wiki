@@ -38,21 +38,31 @@ It should give you a few debug lines to show you the versions of python modules 
 
 Now let's setup the framework for your code. We'll need to have a few configuration options ready to go. 
 
-1. A human-readable name for your site. 
-2. A system-readable name for your site, like an abbreviation. 
+1. A human-readable name for your site. For example here I'll use "Contoso Widgets"
+2. A system-readable name for your site, like an abbreviation. Here I'll use "cw".
 
-In `scripts/supportedsites.py` add a row for your site in dictionary format. `"abbreviation" : "Name of my site"`
+In `scripts/supportedsites.py` add a row for your site in dictionary format. `"cw" : "Contoso Widgets",`
 
-In `gallery-dl/extractor/__init__.py` add a row to modules with the system-readable name for your site. 
+In `gallery-dl/extractor/__init__.py` add a row to modules with the system-readable name for your site. `"cw",`
 
-<Add instructions for initial code>
+TODO: `<Placeholder for unit test>`
 
+Create a file in `gallery-dl/extractor/cw.py` The filename here must match the abbreviation for your site. Now populate that file with this bare-bones example to get us started:
 
-
-    <Add files/changes for extractor/__init__.py>
-    <Add files/changes for supportedsites.py>
-    <add human readable comments in docs/supportedsites.md>
-
+`from .common import Extractor, Message
+from .. import text
 
 
+class ExampleTestExtractor(Extractor):
+    category = "example"
+    subcategory = "test"
+    pattern = r"(?:https?://)?example\.org"
+
+    def items(self):
+        url = "https://www.iana.org/_img/2022/iana-logo-header.svg"
+        data = text.nameext_from_url(url)
+        yield Message.Directory, data
+        yield Message.Url, url, data`
+
+Now your framework is all setup. In part 2 we'll talk about that last file as the Extractor file and will work on developing the code for that. 
 
