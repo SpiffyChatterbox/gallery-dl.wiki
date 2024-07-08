@@ -22,12 +22,18 @@ GalleryExtractor - Example code for how you can find the URLs in an album, and s
 Lets go back and look at the sample code in our extractor:
 
 `from .common import Extractor, Message
-from .. import text
+from .. import text`  
+Here we import those files I mentioned earlier. This is how we call them. 
 
-class ExampleTestExtractor(Extractor):
-    category = "example"
-    subcategory = "test"
-    pattern = r"(?:https?://)?example\.org"
+`class CWExampleExtractor(Extractor):`  
+Now we're setting up the class. It doesn't matter what you call it, but most people call it a name that relates to our site and what we're doing. 
+
+`    category = "cw"`
+This has to align with our site abbreviation name we've been using all along. 
+`    subcategory = "test"`  
+`<<Note from SpiffyChatterbox - I'm not sure what this one does>>`
+`    pattern = r"(?:https?://)?contosoweb\.com"`  
+This is how gallery-dl determines when to use this extractor. It's very important to get your regex right on this. It also has to be unique among all of the other extractors. 
 
     def items(self):
         url = "https://www.iana.org/_img/2022/iana-logo-header.svg"
