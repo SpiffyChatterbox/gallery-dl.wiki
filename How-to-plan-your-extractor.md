@@ -17,7 +17,12 @@ GalleryExtractor - Example code for how you can find the URLs in an album, and s
 [message.py](https://github.com/mikf/gallery-dl/blob/master/gallery_dl/extractor/message.py) - This is how you communicate with gallery-dl. You send it a Message() with the URL of your page, along with information it needs for the database like the site, filename, etc. 
 
 
+***
 
+So you'll want to think about what data needs to be collected and stored for your site. 
+If you're saving files in albums, then you'll need a string for the name of the album. 
+If you're putting the artists name as part of the filename, then you'll need the artist name. 
+When 
 
 
 
