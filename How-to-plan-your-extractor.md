@@ -11,8 +11,8 @@ root_from_url - Pass it a full URL, and it returns back the site.  Pass it `(htt
 
 [common.py](https://github.com/mikf/gallery-dl/blob/master/gallery_dl/extractor/common.py) - These are the common methods you'll want to use. 
 
-Extractor - This is how you download an individual file. 
-GalleryExtractor - Example code for how you can find the URLs in an album, and send those to the Extractor. 
+* Extractor - This is how you download an individual file. 
+* GalleryExtractor - Example code for how you can find the URLs in an album, and send those to the Extractor. 
 
 [message.py](https://github.com/mikf/gallery-dl/blob/master/gallery_dl/extractor/message.py) - This is how you communicate with gallery-dl. You send it a Message() with the URL of your page, along with information it needs for the database like the site, filename, etc. 
 
