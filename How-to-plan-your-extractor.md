@@ -21,8 +21,8 @@ GalleryExtractor - Example code for how you can find the URLs in an album, and s
 
 Lets go back and look at the sample code in our extractor:
 
-`from .common import Extractor, Message
-from .. import text`  
+`from .common import Extractor, Message`
+`from .. import text`  
 Here we import those files I mentioned earlier. This is how we call them. 
 
 `class CWExampleExtractor(Extractor):`  
