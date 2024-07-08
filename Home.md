@@ -13,8 +13,9 @@ These aren't strictly required, but if you don't know at least the basics about 
 up on them before going too much further. I'll skim them in case you're unfamiliar, but if you have trouble following, you may want to read up more on them. 
 
 1. Github basic terms. Forking, branching, merging, and pushing. 
-2. Python Classes/class inheritance
-3. Need to understand websites well enough to determine how you want to handle downloads.   
+2. Regex. Don't need to be an expert, but need to create an accurate URL filter. 
+3. Python Classes/class inheritance
+4. Need to understand websites well enough to determine how you want to handle downloads.   
 _e.g. If you don't know what an API is, you probably aren't ready to decide if an API is available._ 
 
 
