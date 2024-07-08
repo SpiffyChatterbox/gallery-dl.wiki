@@ -24,7 +24,6 @@ Lets go back and look at the sample code in our extractor:
 `from .common import Extractor, Message
 from .. import text
 
-
 class ExampleTestExtractor(Extractor):
     category = "example"
     subcategory = "test"
