@@ -35,12 +35,17 @@ This has to align with our site abbreviation name we've been using all along.
 `    pattern = r"(?:https?://)?contosoweb\.com"`  
 This is how gallery-dl determines when to use this extractor. It's very important to get your regex right on this. It also has to be unique among all of the other extractors. 
 
-    def items(self):
-        url = "https://www.iana.org/_img/2022/iana-logo-header.svg"
-        data = text.nameext_from_url(url)
-        yield Message.Directory, data
-        yield Message.Url, url, data`
+'    def items(self):'  
+An `items()` method is required. This is how you setup the URLs that interact with gallery-dl.
+`        url = "https://www.contosoweb.com/_img/gallery/2022/fancy-image.jpg"`
+You need a url parameter, as this is what gallery-dl is ultimately here for - downloading this file. We won't keep it in our sample code for long, but it's good for getting started. 
+`        data = text.nameext_from_url(url)`  
+You need a `data` parameter, which is a dictionary of information about your file. 
+`        yield Message.Directory, data
+        yield Message.Url, url, data`  
+And here is where we finally pass the URL and Data parameters to Message, which tells gallery-dl to download the file, where to store it, and let it do it's tracking magic. 
 
+In the next (and last) installment, I'll show you how to modify this for your site. 
 
 
 
