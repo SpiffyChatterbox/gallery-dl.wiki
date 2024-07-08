@@ -64,5 +64,5 @@ Create a file in `gallery-dl/extractor/cw.py` The filename here must match the a
 `        yield Message.Directory, data`  
 `        yield Message.Url, url, data`  
 
-Now your framework is all setup. In part 2 we'll talk about that last file as the Extractor file and will work on developing the code for that. 
+Now your framework is all setup. In [part 2](https://github.com/SpiffyChatterbox/gallery-dl/wiki/How-to-plan-your-extractor)we'll talk about that last file as the Extractor file and how that works. 
 
