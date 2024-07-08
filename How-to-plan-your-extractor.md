@@ -19,10 +19,35 @@ GalleryExtractor - Example code for how you can find the URLs in an album, and s
 
 ***
 
+Lets go back and look at the sample code in our extractor:
+
+`from .common import Extractor, Message
+from .. import text
+
+
+class ExampleTestExtractor(Extractor):
+    category = "example"
+    subcategory = "test"
+    pattern = r"(?:https?://)?example\.org"
+
+    def items(self):
+        url = "https://www.iana.org/_img/2022/iana-logo-header.svg"
+        data = text.nameext_from_url(url)
+        yield Message.Directory, data
+        yield Message.Url, url, data`
+
+
+
+
+
+
+
+***
+
 So you'll want to think about what data needs to be collected and stored for your site. 
 If you're saving files in albums, then you'll need a string for the name of the album. 
 If you're putting the artists name as part of the filename, then you'll need the artist name. 
-When 
+When you click a link for an image, does the URL change? We'll need to add that as well. 
 
 
 
