@@ -36,9 +36,18 @@ It should give you a few debug lines to show you the versions of python modules 
 
 ## Creating your extractor framework:
 
+Now let's setup the framework for your code. We'll need to have a few configuration options ready to go. 
 
+1. A human-readable name for your site. 
+2. A system-readable name for your site, like an abbreviation. 
+
+In `scripts/supportedsites.py` add a row for your site in dictionary format. `"abbreviation" : "Name of my site"`
+
+In `gallery-dl/extractor/__init__.py` add a row to modules with the system-readable name for your site. 
 
 <Add instructions for initial code>
+
+
 
     <Add files/changes for extractor/__init__.py>
     <Add files/changes for supportedsites.py>
