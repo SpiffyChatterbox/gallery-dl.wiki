@@ -30,36 +30,25 @@ Now we're setting up the class. It doesn't matter what you call it, but most peo
 
 `    category = "cw"`
 This has to align with our site abbreviation name we've been using all along. 
+
 `    subcategory = "test"`  
 `<<Note from SpiffyChatterbox - I'm not sure what this one does>>`
+
 `    pattern = r"(?:https?://)?contosoweb\.com"`  
 This is how gallery-dl determines when to use this extractor. It's very important to get your regex right on this. It also has to be unique among all of the other extractors. 
 
-'    def items(self):'  
-An `items()` method is required. This is how you setup the URLs that interact with gallery-dl.
-`        url = "https://www.contosoweb.com/_img/gallery/2022/fancy-image.jpg"`
-You need a url parameter, as this is what gallery-dl is ultimately here for - downloading this file. We won't keep it in our sample code for long, but it's good for getting started. 
+`    def items(self):`  
+An `items()` method is required. This is how you setup the URLs that interact with gallery-dl.  
+
+`        url = "https://www.contosoweb.com/_img/gallery/2022/fancy-image.jpg"`  
+You need a `url` parameter, as this is what gallery-dl is ultimately here for - downloading this file. We won't keep it in our sample code for long, but it's good for getting started.  
+
 `        data = text.nameext_from_url(url)`  
-You need a `data` parameter, which is a dictionary of information about your file. 
-`        yield Message.Directory, data
-        yield Message.Url, url, data`  
-And here is where we finally pass the URL and Data parameters to Message, which tells gallery-dl to download the file, where to store it, and let it do it's tracking magic. 
+You need a `data` parameter, which is a dictionary of information about your file.  
+
+`        yield Message.Directory, data`  
+`        yield Message.Url, url, data`  
+And here is where we finally pass the `url` and `data` parameters to `Message`, which tells gallery-dl to download the file, where to store it, and let it do it's tracking magic. 
 
 In the next (and last) installment, I'll show you how to modify this for your site. 
-
-
-
-
-
-
-***
-
-So you'll want to think about what data needs to be collected and stored for your site. 
-If you're saving files in albums, then you'll need a string for the name of the album. 
-If you're putting the artists name as part of the filename, then you'll need the artist name. 
-When you click a link for an image, does the URL change? We'll need to add that as well. 
-
-
-
-
 
