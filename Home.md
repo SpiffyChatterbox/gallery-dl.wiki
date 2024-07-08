@@ -1,0 +1,49 @@
+Tips for developing your own extractor for gallery_dl
+
+Gallery-dl is an excellent tool for a datahoarder. It allows you to download images, videos, comics, and more. And it has many features that a run-of-the-mill web scraper doesn't: 
+* It keeps track of what you download so you don't need to download it again
+* has configurations galore
+* It supports authentication
+
+However, it needs to support the site you want to use. For this, someone must create a module called an _extractor_. 
+
+## Prerequisites:
+
+These aren't strictly required, but if you don't know at least the basics about these areas, you should read
+up on them before going too much further. I'll skim them in case you're unfamiliar, but if you have trouble following, you may want to read up more on them. 
+
+1. Github basic terms. Forking, branching, merging, and pushing. 
+2. Python Classes/class inheritance
+3. Need to understand websites well enough to determine how you want to handle downloads. 
+    If you don't know what an API is, you probably aren't ready to decide if an API is available. 
+
+
+## Setting up your code in Github:
+
+Fork your code so you have a copy to work from. 
+
+Login to Github. Go to https://github.com/mikf/gallery-dl/. 
+Hit the "fork" icon in the top right. This will add a copy of gallery-dl to your Github Repositories. 
+Clone your fork locally, and setup a new branch for your extractor. 
+
+Test your setup to make sure it works. At the command line, go to your gallery-dl top-level directory and run:
+
+> python -m gallery_dl --verbose https://files.catbox.moe/94gjye.txt
+
+It should give you a few debug lines to show you the versions of python modules in use, and show you that it downloads the file. 
+
+
+
+## Creating your extractor framework:
+
+
+
+<Add instructions for initial code>
+
+    <Add files/changes for extractor/__init__.py>
+    <Add files/changes for supportedsites.py>
+    <add human readable comments in docs/supportedsites.md>
+
+
+
+
