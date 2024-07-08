@@ -50,20 +50,19 @@ TODO: `<Placeholder for unit test>`
 
 Create a file in `gallery-dl/extractor/cw.py` The filename here must match the abbreviation for your site. Now populate that file with this bare-bones example to get us started:
 
-`from .common import Extractor, Message
-from .. import text
+`from .common import Extractor, Message`  
+`from .. import text`
 
+`class CWExampleExtractor(Extractor):`  
+`    category = "cw"`  
+`    subcategory = "test"`  
+`    pattern = rr"(?:https?://)?contosoweb\.com"`  
 
-class ExampleTestExtractor(Extractor):
-    category = "example"
-    subcategory = "test"
-    pattern = r"(?:https?://)?example\.org"
-
-    def items(self):
-        url = "https://www.iana.org/_img/2022/iana-logo-header.svg"
-        data = text.nameext_from_url(url)
-        yield Message.Directory, data
-        yield Message.Url, url, data`
+`    def items(self):`  
+`        url = "https://www.contosoweb.com/_img/gallery/2022/fancy-image.jpg"`  
+`        data = text.nameext_from_url(url)`  
+`        yield Message.Directory, data`  
+`        yield Message.Url, url, data`  
 
 Now your framework is all setup. In part 2 we'll talk about that last file as the Extractor file and will work on developing the code for that. 
 
