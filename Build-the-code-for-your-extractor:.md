@@ -11,10 +11,10 @@ root_from_url - Pass it a full URL, and it returns back the site.  Pass it `(htt
 
 [common.py](https://github.com/mikf/gallery-dl/blob/master/gallery_dl/extractor/common.py) - These are the common methods you'll want to use. 
 
-Extractor - This has some examples of how data is stored and formatted in the classes. 
+Extractor - This is how you download an individual file. 
+GalleryExtractor - Example code for how you can find the URLs in an album, and send those to the Extractor. 
 
-
-[message.py](https://github.com/SpiffyChatterbox/gallery-dl/blob/master/gallery_dl/extractor/message.py)
+[message.py](https://github.com/mikf/gallery-dl/blob/master/gallery_dl/extractor/message.py) - This is 
 
 
 
