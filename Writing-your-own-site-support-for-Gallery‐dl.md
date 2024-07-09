@@ -1,4 +1,3 @@
-Tips for developing your own extractor for gallery_dl
 
 Gallery-dl is an excellent tool for a datahoarder. It allows you to download images, videos, comics, and more. And it has many features that a run-of-the-mill web scraper doesn't: 
 * It keeps track of what you download so you don't need to download it again
