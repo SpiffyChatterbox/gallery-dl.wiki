@@ -20,6 +20,6 @@ So you'll want to think about what data needs to be collected and stored for you
 
 In case you need additional examples, browse some of the existing PRs. Here's a few straightforward examples:
 
-https://github.com/mikf/gallery-dl/commit/b17e2dcf939e82bb375db0e581daeaf2d3a42b53 
-https://github.com/mikf/gallery-dl/commit/25297815bcc8609317c4b09378c9c35671259756.
-[CatboxFileExtractor](https://github.com/mikf/gallery-dl/blob/da9916c01fab2da9d6cc0c3005c1967b7fd751cc/gallery_dl/extractor/catbox.py#L44-L56) 
+* https://github.com/mikf/gallery-dl/commit/b17e2dcf939e82bb375db0e581daeaf2d3a42b53 
+* https://github.com/mikf/gallery-dl/commit/25297815bcc8609317c4b09378c9c35671259756
+* [CatboxFileExtractor](https://github.com/mikf/gallery-dl/blob/da9916c01fab2da9d6cc0c3005c1967b7fd751cc/gallery_dl/extractor/catbox.py#L44-L56) 
