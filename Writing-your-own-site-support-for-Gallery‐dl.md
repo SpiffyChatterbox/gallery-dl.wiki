@@ -36,7 +36,7 @@ It should give you a few debug lines to show you the versions of python modules 
 
 ## Creating your extractor framework:
 
-Now let's setup the framework for your code. We'll need to have a few configuration options ready to go. 
+Now let's setup the framework for your code. We'll need to have a few configuration options to refer to. 
 
 1. A human-readable name for your site. For example here I'll use "Contoso Widgets"
 2. A system-readable name for your site, like an abbreviation. Here I'll use "cw".
