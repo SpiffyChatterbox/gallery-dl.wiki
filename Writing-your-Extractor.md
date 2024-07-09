@@ -14,7 +14,9 @@ So you'll want to think about what data needs to be collected and stored for you
 * When you click a link for an image, does the URL change? We'll need to add that as well. 
 
 
-
+`<< End Draft here. I still need to cover:
+    adjusting data, Url, yielding to Message. 
+    testing>>`  
 
 ****
 
