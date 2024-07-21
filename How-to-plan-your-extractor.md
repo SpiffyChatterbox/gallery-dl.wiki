@@ -8,6 +8,7 @@ First, there's a few files that you should become familiar with, as they'll help
 * `ext_from_url `- Pass it a full URL, and it returns back the filename extension. Pass it `(http://www.cw.com/file/storage/image.jpg)` and it will return `.jpg`. You'll need this to write your filename. 
 * `nameext_from_url `- Pass it a URL that has a parameter `(http://www.cw.com/file/image.php?search=Pretty%20Pictures)` and it returns back the parameter (`Pretty%20Pictures`). Use this if you want to save "Pretty Pictures" as part of the folder or filename. 
 * `extract` - Extract text between two points of text. If your site text has a piece of data you want to extract, you send this function the full text, the beginning, and the end. For example, `Here is our image of the day: Image123 And here is our favorite of the week` and you want to extract the data at "Image123" then you would extract `"day:", "And here is"`.
+* `extract_all` - Like Extract, but you can pass it a list of fields that you're looking for. [Example here. ](https://github.com/mikf/gallery-dl/blob/db9833c28a62edcdd1f0f542284938a8ec3a6c1a/gallery_dl/extractor/2chan.py#L79)
 
 [common.py](https://github.com/mikf/gallery-dl/blob/master/gallery_dl/extractor/common.py) - These are the common methods you'll want to use. 
 
