@@ -20,8 +20,9 @@ First, there's a few files that you should become familiar with, as they'll help
 
 There are some methods built into the Extractor you can use as well. To test these, inside your `items` you can add:
 
-        `#Saves the full text of the HTML page to the 'page' variable:
+        `#Save the full text of the HTML page to the 'page' variable:  
         page = self.request(text.ensure_http_scheme(self.url)).text  
+        # Output it to the screen for debugging:  
         print(f'**DEBUG OUTPUT::: page = {page}')  
         `
 
