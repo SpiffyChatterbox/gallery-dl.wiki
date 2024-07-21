@@ -18,6 +18,13 @@ First, there's a few files that you should become familiar with, as they'll help
 * You send it a Message() with the URL of your page, along with information it needs for the database like the site, filename, etc. 
 
 
+There are some methods built into the Extractor you can use as well. To test these, inside your `items` you can add:
+
+        `#Saves the full text of the HTML page to the 'page' variable:
+        page = self.request(text.ensure_http_scheme(self.url)).text  
+        print(f'**DEBUG OUTPUT::: page = {page}')  
+        `
+
 ***
 
 Lets go back and look at the sample code in our extractor:
