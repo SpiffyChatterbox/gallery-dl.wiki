@@ -56,7 +56,7 @@ Create a file in `gallery-dl/extractor/cw.py` The filename here must match the a
 `class CWExampleExtractor(Extractor):`  
 `    category = "cw"`  
 `    subcategory = "test"`  
-`    pattern = rr"(?:https?://)?contosoweb\.com"`  
+`    pattern = r"(?:https?://)?contosoweb\.com"`  
 
 `    def items(self):`  
 `        url = "https://www.contosoweb.com/_img/gallery/2022/fancy-image.jpg"`  
