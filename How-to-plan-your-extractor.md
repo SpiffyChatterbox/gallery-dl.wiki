@@ -60,5 +60,18 @@ You need a `data` parameter, which is a dictionary of information about your fil
 `        yield Message.Url, url, data`  
 And here is where we finally pass the `url` and `data` parameters to `Message`, which tells gallery-dl to download the file, where to store it, and let it do it's tracking magic. 
 
+
+***
+
+One other tidbit: I like to put some print lines to help me debug what's going on. Inside my items() method, I'll put a line like this:
+
+`print(f'*** Debug:: Data is {data}')`
+
+So I can see what the variables are set to. This helps me work through the kinks and see what's going on. 
+
+
+***
+
+
 [In the next (and last) installment](https://github.com/SpiffyChatterbox/gallery-dl/wiki/Writing-your-Extractor), I'll show you how to modify this for your site. 
 
