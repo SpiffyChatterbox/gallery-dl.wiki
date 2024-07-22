@@ -65,7 +65,7 @@ And here is where we finally pass the `url` and `data` parameters to `Message`, 
 
 One other tidbit: I like to put some print lines to help me debug what's going on. Inside my items() method, I'll put a line like this:
 
-`print(f'*** Debug:: Data is {data}')`
+`self.log.debug(f"Logging in with URL set to {url}")`
 
 So I can see what the variables are set to. This helps me work through the kinks and see what's going on. 
 
