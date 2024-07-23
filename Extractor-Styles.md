@@ -3,14 +3,14 @@ If you want to look at other extractors for inspiration and content, find some f
 
 | Extractor    | Description   | Site           | Content Type | Groupings   | API?       | Other Notes | 
 | ------------ | ------------- | ------------   | ------------ |  ---------- | ---------- | ---------- | 
-| 2ch          |               | 2ch.hk        | 4chan style threads and boards  |
-| 2chan        | Futaba Channel |               |4chan style threads and boards |
-| 2chen        |                 | sturdychan.help | 4chan style threads and boards  |
+| 2ch          |               | 2ch.hk        | Images | 4chan style threads and boards  |
+| 2chan        | Futaba Channel |               | Images | |4chan style threads and boards |
+| 2chen        |                 | sturdychan.help | Images | | 4chan style threads and boards  |
 | 35photo      | 35PHOTO        |                  | Photos. | Can be selected by galleries, tags, users, or genre. | Using API.  | Uses good Docstring formatting. |
-| 3dbooru      |   | behoimi.org    |  Images. Can be selected by popular, pools, or tags. Uses good Docstring formatting.
-| 4archive     | | 4archive.org   | 4chan style threads and boards |
-| 4chan        |  |4chan.org      | 4chan style threads and boards |
-| 4chanarchives | | https://4chanarchives.com | 4chan style threads and boards |
+| 3dbooru      |   | behoimi.org    |  Images | Can be selected by popular, pools, or tags. | | Uses good Docstring formatting.
+| 4archive     | | 4archive.org  | Images | 4chan style threads and boards |
+| 4chan        |  |4chan.org     | Images | 4chan style threads and boards |
+| 4chanarchives | | https://4chanarchives.com | Images | 4chan style threads and boards |
 | 500px        |    |   | Photos. Can be selected by users, galleries, favorites, or queries. Using API. Uses good Docstring formatting. |
 | 8chan | | https://8chan.moe/| 4chan style threads and boards |
 | 8muses | | https://comics.8muses.com/ | Comics -> Image Albums | 
