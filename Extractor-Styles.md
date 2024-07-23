@@ -19,14 +19,14 @@ If you want to look at other extractors for inspiration and content, find some f
 | artstation | | https://www.artstation.com/ | Images, Videos. | Projects, Users, albums, likes of a user, collection, users' collection, challenges, search results, users' followed users. Handles pagination. | Handles some Cloudflare issues. 
 | aryion | | https://aryion.com/ | Images in PHPBB Forum. | User gallery, user's favorites galleries, tag searches. | | Uses good Docstring formatting. |
 | allgirlbooru | All girl       | | | | | 
-| batoto | | https://bato.to/| | | | | 
-||||||||
+| batoto | | https://bato.to/| Comics | Chapters,  | | | 
+|bbc | |  https://bbc.co.uk/ | Images | Program galleries ||Uses good Docstring formatting.|
 
 | Extractor    | Description   | Site           | Content Type | Groupings   | API?       | Other Notes | 
 | ------------ | ------------- | ------------   | ------------ |  ---------- | ---------- | ---------- | 
-||||||||
-||||||||
-||||||||
+| behance | | https://www.behance.net/| Image, videos  | Galleries, user galleries, collection galleries,   | Uses API | GraphQL Queries|
+| blogger | blogs || Images, video | Posts, Search Results, Label, | Uses API||
+|bluesky||https://bsky.app/|| User, Likes, Feed, List, following, avatar, || Uses API|
 ||||||||
 ||||||||
 ||||||||
