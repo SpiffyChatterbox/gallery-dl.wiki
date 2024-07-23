@@ -16,9 +16,10 @@ If you want to look at other extractors for inspiration and content, find some f
 | 8muses | | https://comics.8muses.com/ | Comics -> Image Albums | 
 | adultempire  | Adult Empire   | (Dunno, requires account) |
 | architizer | | https://architizer.com/ | Architecture Projects. Can be selected by Project, Firm | 
-| artstation | | https://www.artstation.com/ | Images, Videos. 
-aryion
+| artstation | | https://www.artstation.com/ | Images, Videos. | Projects, Users, albums, likes of a user, collection, users' collection, challenges, search results, users' followed users. Handles pagination. | Handles some Cloudflare issues. 
+| aryion | | https://aryion.com/ | Images in PHPBB Forum. | User gallery, user's favorites galleries, tag searches. | Uses good Docstring formatting. |
 | allgirlbooru | All girl       | | | | | 
+| batoto | | https://bato.to/| | | | | 
 
 
 
