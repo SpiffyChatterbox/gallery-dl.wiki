@@ -7,6 +7,8 @@ If you want to look at other extractors for inspiration and content, find some f
 | 2chan        | Futaba Channel | 4chan style threads and boards |
 | 2chen        | sturdychan.help | 4chan style threads and boards  |
 | 35photo      | 35PHOTO        | Photos. Can be selected by galleries, tags, users, or genre. Using API.  Uses good Docstring formatting. |
+| 3dbooru      | behoimi.org |  Images. Can be selected by popular, pools, or tags. Uses good Docstring formatting.
+| 4archive     | 4archive.org| 4chan style threads and boards |
 | adultempire  | Adult Empire | (Dunno, requires account) |
 | allgirlbooru | All girl      | 
 
