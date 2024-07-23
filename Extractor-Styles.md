@@ -1,16 +1,24 @@
 If you want to look at other extractors for inspiration and content, find some from below that use a similar Content Type as your site uses. 
 
 
-| Extractor    | Description   | Content Type |
-| ------------ | ------------- | ------------ |
-| 2ch          | 2ch.hk        | 4chan style threads and boards  |
-| 2chan        | Futaba Channel | 4chan style threads and boards |
-| 2chen        | sturdychan.help | 4chan style threads and boards  |
-| 35photo      | 35PHOTO        | Photos. Can be selected by galleries, tags, users, or genre. Using API.  Uses good Docstring formatting. |
-| 3dbooru      | behoimi.org |  Images. Can be selected by popular, pools, or tags. Uses good Docstring formatting.
-| 4archive     | 4archive.org| 4chan style threads and boards |
-| adultempire  | Adult Empire | (Dunno, requires account) |
-| allgirlbooru | All girl      | 
+| Extractor    | Description   | Site           | Content Type |
+| ------------ | ------------- | ------------   | ------------ |
+| 2ch          |               | 2ch.hk        | 4chan style threads and boards  |
+| 2chan        | Futaba Channel |               |4chan style threads and boards |
+| 2chen        |                 | sturdychan.help | 4chan style threads and boards  |
+| 35photo      | 35PHOTO        |                  | Photos. Can be selected by galleries, tags, users, or genre. Using API.  Uses good Docstring formatting. |
+| 3dbooru      |   | behoimi.org    |  Images. Can be selected by popular, pools, or tags. Uses good Docstring formatting.
+| 4archive     | | 4archive.org   | 4chan style threads and boards |
+| 4chan        |  |4chan.org      | 4chan style threads and boards |
+4chanarchives
+500px
+8chan
+8muses
+| adultempire  | Adult Empire   | (Dunno, requires account) |
+architizer
+artstation
+aryion
+| allgirlbooru | All girl       | 
 
 
 
