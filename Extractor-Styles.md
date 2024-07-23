@@ -1,12 +1,12 @@
 If you want to look at other extractors for inspiration and content, find some from below that use a similar Content Type as your site uses. 
 
 
-| Extractor    | Description   | Site           | Content Type |
-| ------------ | ------------- | ------------   | ------------ |
+| Extractor    | Description   | Site           | Content Type | Groupings   | API?       | Other Notes | 
+| ------------ | ------------- | ------------   | ------------ |  ---------- | ---------- | ---------- | 
 | 2ch          |               | 2ch.hk        | 4chan style threads and boards  |
 | 2chan        | Futaba Channel |               |4chan style threads and boards |
 | 2chen        |                 | sturdychan.help | 4chan style threads and boards  |
-| 35photo      | 35PHOTO        |                  | Photos. Can be selected by galleries, tags, users, or genre. Using API.  Uses good Docstring formatting. |
+| 35photo      | 35PHOTO        |                  | Photos. | Can be selected by galleries, tags, users, or genre. | Using API.  | Uses good Docstring formatting. |
 | 3dbooru      |   | behoimi.org    |  Images. Can be selected by popular, pools, or tags. Uses good Docstring formatting.
 | 4archive     | | 4archive.org   | 4chan style threads and boards |
 | 4chan        |  |4chan.org      | 4chan style threads and boards |
@@ -15,10 +15,10 @@ If you want to look at other extractors for inspiration and content, find some f
 | 8chan | | https://8chan.moe/| 4chan style threads and boards |
 | 8muses | | https://comics.8muses.com/ | Comics -> Image Albums | 
 | adultempire  | Adult Empire   | (Dunno, requires account) |
-architizer
-artstation
+| architizer | | https://architizer.com/ | Architecture Projects. Can be selected by Project, Firm | 
+| artstation | | https://www.artstation.com/ | Images, Videos. 
 aryion
-| allgirlbooru | All girl       | 
+| allgirlbooru | All girl       | | | | | 
 
 
 
