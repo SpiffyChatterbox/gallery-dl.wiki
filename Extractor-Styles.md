@@ -1,0 +1,32 @@
+If you want to look at other extractors for inspiration and content, find some from below that use a similar Content Type as your site uses. 
+
+
+| Abbreviation | Description   | Content Type |
+| ------------ | ------------- | ------------ |
+| 2ch          | ????           | 4chan style threads and boards  |
+| 2chan        | Futaba Channel| 4chan style threads and boards |
+| 35photo      | 35PHOTO     |Photos. Can be selected by galleries, tags, users, or genre. Using API.  Uses good Docstring formatting. |
+
+
+
+
+<<Placeholder for Taxonomy?
+From Hotleaks:
+    Posts, Categories, Creator, Search Results
+
+
+
+3dbooru:
+    Tag, Pool, Post, Popular
+
+500Px:
+    Gallery, Favorite, Queries
+
+8muses:
+    Album
+
+Architizer:
+    Project, Firm
+
+Artstation:
+    Assets, Likes, Collections, Challenge, Following
