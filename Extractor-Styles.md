@@ -10,10 +10,10 @@ If you want to look at other extractors for inspiration and content, find some f
 | 3dbooru      |   | behoimi.org    |  Images. Can be selected by popular, pools, or tags. Uses good Docstring formatting.
 | 4archive     | | 4archive.org   | 4chan style threads and boards |
 | 4chan        |  |4chan.org      | 4chan style threads and boards |
-4chanarchives
-500px
-8chan
-8muses
+| 4chanarchives | | https://4chanarchives.com | 4chan style threads and boards |
+| 500px        |    |   | Photos. Can be selected by users, galleries, favorites, or queries. Using API. Uses good Docstring formatting. |
+| 8chan | | https://8chan.moe/| 4chan style threads and boards |
+| 8muses | | https://comics.8muses.com/ | Comics -> Image Albums | 
 | adultempire  | Adult Empire   | (Dunno, requires account) |
 architizer
 artstation
