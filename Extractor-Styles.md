@@ -27,11 +27,11 @@ If you want to look at other extractors for inspiration and content, find some f
 | behance | | https://www.behance.net/| Image, videos  | Galleries, user galleries, collection galleries,   | Uses API | GraphQL Queries|
 | blogger | blogs || Images, video | Posts, Search Results, Label, | Uses API||
 |bluesky||https://bsky.app/|| User, Likes, Feed, List, following, avatar, || Uses API|
-||||||||
-||||||||
-||||||||
-||||||||
-||||||||
+|booru|||||||
+|bunkr||https://bunkr.sk|Images|Albums|||
+|catbox||https://catbox.moe/|Images|Albums|||
+|chevereto |||Images|Albums, Users|||
+|comicvine||https://comicvine.gamespot.com/"""|Images|Tags, Galleries|||
 ||||||||
 ||||||||
 ||||||||
