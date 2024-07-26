@@ -27,6 +27,9 @@ There are some methods built into the Extractor you can use as well. To test the
         print(f'**DEBUG OUTPUT::: page = {page}')  
         `
 
+And some variables of interest you can reference in your methods:
+    self.match, self.match.groups
+
 ***
 
 Lets go back and look at the sample code in our extractor:
