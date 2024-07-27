@@ -32,6 +32,12 @@ If you want to look at other extractors for inspiration and content, find some f
 |catbox||https://catbox.moe/|Images|Albums|||
 |chevereto |||Images|Albums, Users|||
 |comicvine||https://comicvine.gamespot.com/"""|Images|Tags, Galleries|||
+|cyberdrop||https://cyberdrop.me|Files|Albums|||
+|danbooru||https://danbooru.donmai.us|Images|Tags, Pools, Posts, Popular||Used for other Danbooru instances. |
+||||||||
+||||||||
+||||||||
+||||||||
 ||||||||
 ||||||||
 ||||||||
@@ -39,6 +45,7 @@ If you want to look at other extractors for inspiration and content, find some f
 
 
 
+|wikifeet||https://www.wikifeet.com/celebs|Images|Galleries|||
 |vipergirls||https://vipergirls.to/|Images in PHPBB Forum.|Threads, Posts|||
 
 
