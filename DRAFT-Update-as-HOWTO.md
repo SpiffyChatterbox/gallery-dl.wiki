@@ -5,6 +5,17 @@ Build your BASE_PATTERN regex for the website.
 
 *What is the unique url that identifies your extractor for this site?*
 
+
+Classes are all about "getting" the information we need about the page, and "setting" the information where gallery-dl can use it. 
+
+* Get the URL from the command line, set the URL to the image
+* Get the image name, set the file name
+* Get the album name, set the folder name
+
+We have to GET the information from the URL or the page text. 
+We have to SET the answers in variables that gallery-dl recognizes. 
+
+
 ## Bare Bones Extractor
 
 Setup a regex for the url page
@@ -51,4 +62,18 @@ So I had to find some other part of the URL to inject into the filename for rand
 >```
 
 Which suits me fine. Now I get one top level folder for the sitename (`category`), a subfolder for the artistname (`user_id`), and a unique filename (`self.user_id + '-' + self.image_id`).
+
+
+At this point you should be able to use gallery-dl to input a url for a specific image page, and gallery-dl finds the full image, downloads it to a folder and filename of your choosing. You should be able to put in a list of these URLs and they all download to the correct folder and filename. 
+
+If you haven't gotten that working, keep working on it before trying to continue.
+
+------
+
+## Gallery Extractor
+
+OK, so you don't want to be copy/pasting unique URLs for each image page. That would defeat the purpose of automation. So next step is we need to find the "Gallery" or Album page and set that up. This is where things start getting good. 
+
+
+
 
