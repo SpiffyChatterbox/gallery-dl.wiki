@@ -52,16 +52,3 @@ So I had to find some other part of the URL to inject into the filename for rand
 
 Which suits me fine. Now I get one top level folder for the sitename (`category`), a subfolder for the artistname (`user_id`), and a unique filename (`self.user_id + '-' + self.image_id`).
 
-
-
-
-
------
-Then in your "Extractor" Class, build the pattern for your "Image" pages. 
-
-*What is the style of url that matches when gallery-dl should recognize that it's time to look for an image?
-
-Yield this back as "url."
-
-Yield back "None" to the data field. 
-
