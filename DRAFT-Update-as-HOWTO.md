@@ -8,7 +8,7 @@ Build your BASE_PATTERN regex for the website.
 
 Classes are all about "getting" the information we need about the page, and "setting" the information where gallery-dl can use it. 
 
-* Get the URL from the command line, set the URL to the image
+* Get the page URL from the command line, set the image URL 
 * Get the image name, set the file name
 * Get the album name, set the folder name
 
