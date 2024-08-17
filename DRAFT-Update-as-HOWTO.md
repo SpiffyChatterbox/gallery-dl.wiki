@@ -75,5 +75,7 @@ If you haven't gotten that working, keep working on it before trying to continue
 OK, so you don't want to be copy/pasting unique URLs for each image page. That would defeat the purpose of automation. So next step is we need to find the "Gallery" or Album page and set that up. This is where things start getting good. 
 
 
+Setup your initializer method. This needs a self.root 
+
 
 
